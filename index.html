@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RemoteSwitch Pro - Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; color: #1a1f2b; max-width: 760px; margin: 0 auto; padding: 24px 18px 60px; }
+  h1 { font-size: 1.8rem; margin-bottom: 4px; }
+  h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px solid #dde3ee; padding-bottom: 4px; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+  th, td { border: 1px solid #cfd7e6; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f0f4fb; }
+  .updated { color: #5a6578; }
+</style>
+</head>
+<body>
+<h1>RemoteSwitch Pro - Privacy Policy</h1>
+<p class="updated">Last updated: 18 December 2026</p>
+
+<h2>Who we are</h2>
+<p>RemoteSwitch Pro is a free Android app that works as a Wi-Fi remote for devices connected to your own ESP32 controller. It lets you switch up to five outputs on and off and set timers. The app is published by jM Softwares &amp; Circuit Labs. You can contact us at <a href="mailto:jmsclabs@gmail.com">jmsclabs@gmail.com</a>.</p>
+<p>The app has no sign-up and no user account. It talks only to your ESP32 controller, over Wi-Fi (your own router or the controller's own network). We run no server and we do not receive your data.</p>
+
+<h2>Information the app uses</h2>
+<p>The app keeps the following only on your phone. It never leaves your phone through our app.</p>
+<ul>
+  <li>Your settings: output names, how many outputs you show, and timer choices.</li>
+  <li>When outputs were last switched on, so the screen can show how long they have been on.</li>
+  <li>Your lock choice (fingerprint or pattern). For a pattern, the app saves a scrambled code of the pattern, not the pattern itself.</li>
+  <li>Your fingerprint is never seen or saved by the app. Android checks it and only tells the app "matched" or "not matched".</li>
+</ul>
+<p>The app also keeps, on your phone only, your router's Wi-Fi name and password, your ESP32 controller's address, and the controller's own Wi-Fi name and password. You type these in Settings or in ESP32 Configure. They are sent only to your ESP32 controller, over its private Wi-Fi, so the controller can join your router. They are saved on the phone without extra encryption, so keep your phone locked.</p>
+<p>Commands you send, such as switching an output on, go directly from your phone to your ESP32 controller. They use plain HTTP on your own Wi-Fi network and never go to the internet.</p>
+<p>Uninstalling the app, or clearing its data in Android settings, deletes everything above.</p>
+
+<h2>Permissions and why the app asks for them</h2>
+<table>
+  <tr><th>Permission</th><th>Why</th></tr>
+  <tr><td>Wi-Fi state and change Wi-Fi</td><td>To join your ESP32 controller's Wi-Fi network and give your phone's previous Wi-Fi back when you press EXIT.</td></tr>
+  <tr><td>Location</td><td>Android requires Location to be switched on and allowed before any app can join a Wi-Fi network. The app does not collect, store or send your location.</td></tr>
+  <tr><td>Internet and network state</td><td>To send commands to your ESP32 controller, and to load ads.</td></tr>
+  <tr><td>Fingerprint / biometric</td><td>To let you unlock the app with your fingerprint.</td></tr>
+  <tr><td>Advertising ID</td><td>Used by Google AdMob to show ads. You can reset or delete it in Android settings.</td></tr>
+</table>
+
+<h2>Ads</h2>
+<p>The app shows one banner ad on the login screen, provided by Google AdMob. To show and measure ads, Google may collect your device's advertising ID, IP address, and basic device and app information. Google handles this data under its own privacy policy: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
+<p>The app is currently offered in India only. If we later offer it in the European Economic Area or the United Kingdom, the app will ask for your consent before showing personalised ads, and we will update this policy first.</p>
+<p>You can limit ad personalisation, or reset your advertising ID, in your Android settings under Privacy or Google, then Ads.</p>
+
+<h2>Sharing, children, security and your choices</h2>
+<p><strong>Sharing.</strong> We do not sell your data and we do not share it with anyone. The only outside company involved is Google, through its ads service described above. The app has no analytics or tracking of its own.</p>
+<p><strong>Children.</strong> The app is not made for children under 13, and we do not knowingly collect data from them.</p>
+<p><strong>Security.</strong> Your lock choice is kept on your phone. Your ESP32 controller's Wi-Fi password also works as an access key: the app sends it with every command, and the controller ignores commands that do not carry it. Keep that password private and change the default one.</p>
+<p><strong>Your choices.</strong> You can turn the app lock off in Settings, clear the app's data in Android settings, or uninstall the app to remove everything it stored.</p>
+<p><strong>Changes.</strong> If we change this policy, we will update the date at the top of this page.</p>
+<p><strong>Contact.</strong> Questions about this policy: <a href="mailto:jmsclabs@gmail.com">jmsclabs@gmail.com</a>.</p>
+</body>
+</html>
